@@ -1,7 +1,7 @@
 {
  "count": 250,
  "fit": 250,
- "remote": 39,
+ "remote": 40,
  "jobs": [
   {
    "title": "[Hanoi] Associate QA cum Customer Support",
@@ -756,6 +756,26 @@
    "first_seen": "2026-09-11"
   },
   {
+   "title": "Tuyển dụng kỹ sư lập trình nhúng PC",
+   "company": "INTECH GROUP",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/tuy%E1%BB%83n-d%E1%BB%A5ng-k%E1%BB%B9-s%C6%B0-l%E1%BA%ADp-tr%C3%ACnh-nh%C3%BAng-pc-at-intech-group-4493210392",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": true,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-11-30"
+  },
+  {
    "title": "WordPress Developer - Middle - Onsite/Remote",
    "company": "Cennext Inc.,",
    "location": "Hanoi, Hanoi, Vietnam",
@@ -1229,7 +1249,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 5,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-13"
@@ -1389,7 +1409,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": false,
-   "min_years": 0,
+   "min_years": 2,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-11"
@@ -4207,6 +4227,26 @@
    "first_seen": "2026-11-18"
   },
   {
+   "title": "Bridge System Engineer (Tech & Non-tech, Up to 65M)",
+   "company": "Hybrid One Co., Ltd.",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/bridge-system-engineer-tech-non-tech-up-to-65m-at-hybrid-one-co-ltd-4495914110",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-11-30"
+  },
+  {
    "title": "BSE",
    "company": "Thundersoft Vietnam",
    "location": "Hanoi, Hanoi, Vietnam",
@@ -4943,46 +4983,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-06"
-  },
-  {
-   "title": "Cloud Engineering - Hanoi, Vietnam",
-   "company": "Discova",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/cloud-engineering-hanoi-vietnam-at-discova-4491111459",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 5,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-11-21"
-  },
-  {
-   "title": "D365 Technical Consultant (Finance & Operations)",
-   "company": "NTT DATA, Inc.",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/d365-technical-consultant-finance-operations-at-ntt-data-inc-4409287292",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 3,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-11-21"
   }
  ]
 }

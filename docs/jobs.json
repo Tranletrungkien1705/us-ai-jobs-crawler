@@ -1,6 +1,6 @@
 {
- "updated": "2026-11-29T16:09:16.039088+00:00",
- "count": 392,
+ "updated": "2026-11-30T20:07:49.983485+00:00",
+ "count": 394,
  "salaried": 28,
  "low_english": 284,
  "fit": 124,
@@ -18,7 +18,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "crawled_at": "2026-11-29T16:09:15.865716+00:00"
+   "crawled_at": "2026-11-30T20:07:49.746510+00:00"
   },
   {
    "job_id": "remotive:2091166",
@@ -33,7 +33,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
-   "crawled_at": "2026-11-29T16:09:15.865443+00:00"
+   "crawled_at": "2026-11-30T20:07:49.746132+00:00"
   },
   {
    "job_id": "remotive:1185979",
@@ -48,7 +48,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "crawled_at": "2026-11-29T16:09:15.864955+00:00"
+   "crawled_at": "2026-11-30T20:07:49.745464+00:00"
   },
   {
    "job_id": "remotive:2091177",
@@ -63,7 +63,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "crawled_at": "2026-11-29T16:09:15.864350+00:00"
+   "crawled_at": "2026-11-30T20:07:49.744648+00:00"
   },
   {
    "job_id": "remoteok:1138185",
@@ -78,7 +78,7 @@
    "senior": false,
    "source": "remoteok",
    "url": "https://remoteOK.com/remote-jobs/remote-content-engineer-developer-documentation-livekit-1138185",
-   "crawled_at": "2026-11-29T16:09:15.863050+00:00"
+   "crawled_at": "2026-11-30T20:07:49.742828+00:00"
   },
   {
    "job_id": "remoteok:1137686",
@@ -198,7 +198,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
-   "crawled_at": "2026-11-29T16:09:16.038350+00:00"
+   "crawled_at": "2026-11-30T20:07:49.982236+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
@@ -213,7 +213,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii",
-   "crawled_at": "2026-11-29T16:09:16.037351+00:00"
+   "crawled_at": "2026-11-30T20:07:49.980913+00:00"
   },
   {
    "job_id": "greenhouse:8265686",
@@ -228,7 +228,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8265686",
-   "crawled_at": "2026-11-29T16:09:15.992253+00:00"
+   "crawled_at": "2026-11-30T20:07:49.917825+00:00"
   },
   {
    "job_id": "greenhouse:5601881",
@@ -243,7 +243,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "crawled_at": "2026-11-29T16:09:15.984032+00:00"
+   "crawled_at": "2026-11-30T20:07:49.906293+00:00"
   },
   {
    "job_id": "greenhouse:8354566",
@@ -258,7 +258,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8354566",
-   "crawled_at": "2026-11-29T16:09:15.983275+00:00"
+   "crawled_at": "2026-11-30T20:07:49.905246+00:00"
   },
   {
    "job_id": "greenhouse:8360665",
@@ -273,7 +273,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8360665&gh_jid=8360665",
-   "crawled_at": "2026-11-29T16:09:15.966486+00:00"
+   "crawled_at": "2026-11-30T20:07:49.882045+00:00"
   },
   {
    "job_id": "greenhouse:8008481003",
@@ -288,7 +288,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-   "crawled_at": "2026-11-29T16:09:15.959159+00:00"
+   "crawled_at": "2026-11-30T20:07:49.871941+00:00"
   },
   {
    "job_id": "greenhouse:8334884",
@@ -303,7 +303,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
-   "crawled_at": "2026-11-29T16:09:15.925382+00:00"
+   "crawled_at": "2026-11-30T20:07:49.823299+00:00"
   },
   {
    "job_id": "greenhouse:8139781",
@@ -318,7 +318,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8139781",
-   "crawled_at": "2026-11-29T16:09:15.924712+00:00"
+   "crawled_at": "2026-11-30T20:07:49.822386+00:00"
   },
   {
    "job_id": "jobicy:164551",
@@ -2736,7 +2736,7 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/silverback-strategies-senior-motion-graphic-designer-remote",
-   "crawled_at": "2026-11-29T16:09:16.037767+00:00"
+   "crawled_at": "2026-11-30T20:07:49.981444+00:00"
   },
   {
    "job_id": "ashby:36135ef8-0064-4445-88aa-6ab31ac03a33",
@@ -2751,7 +2751,7 @@
    "senior": true,
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/cohere/36135ef8-0064-4445-88aa-6ab31ac03a33",
-   "crawled_at": "2026-11-29T16:09:16.022385+00:00"
+   "crawled_at": "2026-11-30T20:07:49.960765+00:00"
   },
   {
    "job_id": "ashby:58c1bb1d-2a19-42af-84e2-e6d276591ef6",
@@ -2766,37 +2766,7 @@
    "senior": true,
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/cohere/58c1bb1d-2a19-42af-84e2-e6d276591ef6",
-   "crawled_at": "2026-11-29T16:09:16.021970+00:00"
-  },
-  {
-   "job_id": "greenhouse:8054645",
-   "title": "Social Media & Content Manager",
-   "company": "Flexport",
-   "region": "Chicago, Illinois, United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
-   "crawled_at": "2026-11-29T16:09:15.994764+00:00"
-  },
-  {
-   "job_id": "greenhouse:8054644",
-   "title": "Social Media & Content Manager",
-   "company": "Flexport",
-   "region": "New York City, New York, United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
-   "crawled_at": "2026-11-29T16:09:15.994746+00:00"
+   "crawled_at": "2026-11-30T20:07:49.960227+00:00"
   },
   {
    "job_id": "greenhouse:8044163",
@@ -2811,7 +2781,37 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
-   "crawled_at": "2026-11-29T16:09:15.994727+00:00"
+   "crawled_at": "2026-11-30T20:07:49.922847+00:00"
+  },
+  {
+   "job_id": "greenhouse:8054644",
+   "title": "Social Media & Content Manager",
+   "company": "Flexport",
+   "region": "New York City, New York, United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
+   "crawled_at": "2026-11-30T20:07:49.922821+00:00"
+  },
+  {
+   "job_id": "greenhouse:8054645",
+   "title": "Social Media & Content Manager",
+   "company": "Flexport",
+   "region": "Chicago, Illinois, United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
+   "crawled_at": "2026-11-30T20:07:49.922787+00:00"
   },
   {
    "job_id": "greenhouse:8203216",
@@ -2826,7 +2826,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8203216",
-   "crawled_at": "2026-11-29T16:09:15.984277+00:00"
+   "crawled_at": "2026-11-30T20:07:49.906649+00:00"
   },
   {
    "job_id": "greenhouse:8376773",
@@ -2841,7 +2841,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8376773",
-   "crawled_at": "2026-11-29T16:09:15.983580+00:00"
+   "crawled_at": "2026-11-30T20:07:49.905650+00:00"
   },
   {
    "job_id": "greenhouse:8349732",
@@ -2856,7 +2856,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8349732&gh_jid=8349732",
-   "crawled_at": "2026-11-29T16:09:15.969043+00:00"
+   "crawled_at": "2026-11-30T20:07:49.885585+00:00"
   },
   {
    "job_id": "greenhouse:8359528",
@@ -2871,7 +2871,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8359528&gh_jid=8359528",
-   "crawled_at": "2026-11-29T16:09:15.967026+00:00"
+   "crawled_at": "2026-11-30T20:07:49.882820+00:00"
   },
   {
    "job_id": "greenhouse:8879740002",
@@ -2886,7 +2886,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002",
-   "crawled_at": "2026-11-29T16:09:15.962289+00:00"
+   "crawled_at": "2026-11-30T20:07:49.876185+00:00"
   },
   {
    "job_id": "greenhouse:8247246",
@@ -2901,7 +2901,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
-   "crawled_at": "2026-11-29T16:09:15.927326+00:00"
+   "crawled_at": "2026-11-30T20:07:49.825819+00:00"
   },
   {
    "job_id": "greenhouse:7718015",
@@ -2916,7 +2916,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
-   "crawled_at": "2026-11-29T16:09:15.926245+00:00"
+   "crawled_at": "2026-11-30T20:07:49.824356+00:00"
   },
   {
    "job_id": "greenhouse:8319764",
@@ -2931,7 +2931,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8319764",
-   "crawled_at": "2026-11-29T16:09:15.925103+00:00"
+   "crawled_at": "2026-11-30T20:07:49.822931+00:00"
   },
   {
    "job_id": "greenhouse:6207950004",
@@ -2946,7 +2946,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/figma/jobs/6207950004?gh_jid=6207950004",
-   "crawled_at": "2026-11-29T16:09:15.921360+00:00"
+   "crawled_at": "2026-11-30T20:07:49.817962+00:00"
   },
   {
    "job_id": "greenhouse:8412438",
@@ -2961,7 +2961,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8412438",
-   "crawled_at": "2026-11-29T16:09:15.920819+00:00"
+   "crawled_at": "2026-11-30T20:07:49.817366+00:00"
   },
   {
    "job_id": "greenhouse:8324482",
@@ -2976,7 +2976,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-   "crawled_at": "2026-11-29T16:09:15.902933+00:00"
+   "crawled_at": "2026-11-30T20:07:49.793034+00:00"
   },
   {
    "job_id": "greenhouse:8324476",
@@ -2991,7 +2991,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
-   "crawled_at": "2026-11-29T16:09:15.902914+00:00"
+   "crawled_at": "2026-11-30T20:07:49.793006+00:00"
   },
   {
    "job_id": "greenhouse:8922693002",
@@ -3006,7 +3006,37 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
-   "crawled_at": "2026-11-29T16:09:15.902488+00:00"
+   "crawled_at": "2026-11-30T20:07:49.792395+00:00"
+  },
+  {
+   "job_id": "remoteok:1138148",
+   "title": "SEO - Manager",
+   "company": "Bounteous",
+   "region": "US Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "seo",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148",
+   "crawled_at": "2026-11-30T20:07:49.743856+00:00"
+  },
+  {
+   "job_id": "remoteok:1138249",
+   "title": "Principal AI translation architect 200 languages Rust",
+   "company": "Travoom",
+   "region": "US Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "translat",
+   "ai_skill_kw": "ai",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
+   "crawled_at": "2026-11-30T20:07:49.741207+00:00"
   },
   {
    "job_id": "arbeitnow:organic-growth-content-manager-berlin-382785",
@@ -3037,36 +3067,6 @@
    "source": "arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-medical-writer-principal-medical-writer-44616",
    "crawled_at": "2026-11-29T16:09:15.878000+00:00"
-  },
-  {
-   "job_id": "remoteok:1138148",
-   "title": "SEO - Manager",
-   "company": "Bounteous",
-   "region": "US Only",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "seo",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "remoteok",
-   "url": "https://remoteOK.com/remote-jobs/remote-seo-manager-bounteous-1138148",
-   "crawled_at": "2026-11-29T16:09:15.863840+00:00"
-  },
-  {
-   "job_id": "remoteok:1138249",
-   "title": "Principal AI translation architect 200 languages Rust",
-   "company": "Travoom",
-   "region": "US Only",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "translat",
-   "ai_skill_kw": "ai",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "remoteok",
-   "url": "https://remoteOK.com/remote-jobs/remote-principal-ai-translation-architect-200-languages-rust-travoom-1138249",
-   "crawled_at": "2026-11-29T16:09:15.861810+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/outmarket-ai-head-of-content",
@@ -5031,7 +5031,7 @@
    "senior": true,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-   "crawled_at": "2026-11-29T16:09:15.864565+00:00"
+   "crawled_at": "2026-11-30T20:07:49.744924+00:00"
   },
   {
    "job_id": "remoteok:1138129",
@@ -5091,7 +5091,37 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/stripe-briefing-content-strategist",
-   "crawled_at": "2026-11-29T16:09:16.039088+00:00"
+   "crawled_at": "2026-11-30T20:07:49.983485+00:00"
+  },
+  {
+   "job_id": "jobicy:165070",
+   "title": "AI Productivity Senior Data Analyst",
+   "company": "ŌURA",
+   "region": "USA",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "ai",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/165070-ai-productivity-senior-data-analyst",
+   "crawled_at": "2026-11-30T20:07:49.785099+00:00"
+  },
+  {
+   "job_id": "arbeitnow:remote-senior-medical-writer-uk-london-350934",
+   "title": "Senior Medical Writer | UK",
+   "company": "TransPerfect",
+   "region": "Remote job",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/transperfect/remote-senior-medical-writer-uk-london-350934",
+   "crawled_at": "2026-11-30T20:07:49.750982+00:00"
   },
   {
    "job_id": "jobicy:164870",
