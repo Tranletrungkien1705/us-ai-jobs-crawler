@@ -1,7 +1,7 @@
 {
  "count": 250,
  "fit": 250,
- "remote": 43,
+ "remote": 44,
  "jobs": [
   {
    "title": "[Hanoi] Associate QA cum Customer Support",
@@ -579,6 +579,26 @@
    "fit": true
   },
   {
+   "title": "Senior Programmer & QA Specialist (French Speaking)",
+   "company": "SOCOTEC",
+   "location": "Quận Cầu Giấy, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/senior-programmer-qa-specialist-french-speaking-at-socotec-4491105941",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": true,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-05"
+  },
+  {
    "title": "Senior QA Engineer",
    "company": "Lemon.io",
    "location": "Europe",
@@ -1096,6 +1116,26 @@
   },
   {
    "title": ".NET Developer",
+   "company": "Techvify",
+   "location": "Hanoi Capital Region",
+   "url": "https://vn.linkedin.com/jobs/view/net-developer-at-techvify-4497761093",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": true,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-05"
+  },
+  {
+   "title": ".NET Developer",
    "company": "VPBank",
    "location": "Hanoi, Hanoi, Vietnam",
    "url": "https://vn.linkedin.com/jobs/view/net-developer-at-vpbank-4493477826",
@@ -1329,7 +1369,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 0,
+   "min_years": 5,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-13"
@@ -4943,46 +4983,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-02"
-  },
-  {
-   "title": "Chuyên viên cao cấp Vận hành ứng dụng (AppOps)",
-   "company": "One Mount",
-   "location": "Hanoi Capital Region",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-%E1%BB%A9ng-d%E1%BB%A5ng-appops-at-one-mount-4468724159",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-09-21"
-  },
-  {
-   "title": "Chuyên viên chính phát triển phần mềm (Backend)",
-   "company": "Viettel Telecom",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-ph%C3%A1t-tri%E1%BB%83n-ph%E1%BA%A7n-m%E1%BB%81m-backend-at-viettel-telecom-4491110773",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-11-26"
   }
  ]
 }
