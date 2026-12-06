@@ -1,25 +1,10 @@
 {
- "updated": "2026-12-05T16:16:39.729571+00:00",
- "count": 434,
+ "updated": "2026-12-06T16:17:07.180479+00:00",
+ "count": 436,
  "salaried": 29,
- "low_english": 313,
+ "low_english": 314,
  "fit": 140,
  "jobs": [
-  {
-   "job_id": "remotive:2091166",
-   "title": "Content Reviewer - United States",
-   "company": "TELUS Digital",
-   "region": "USA",
-   "salary": "$14/hour",
-   "has_salary": true,
-   "repl_kw": "content",
-   "ai_skill_kw": "ai,ml",
-   "needs_speaking": false,
-   "senior": false,
-   "source": "remotive",
-   "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
-   "crawled_at": "2026-12-05T16:16:39.478787+00:00"
-  },
   {
    "job_id": "remotive:2091177",
    "title": "Content Reviewer - United States",
@@ -33,7 +18,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "crawled_at": "2026-12-05T16:16:39.477463+00:00"
+   "crawled_at": "2026-12-06T16:17:06.994051+00:00"
   },
   {
    "job_id": "remotive:1749306",
@@ -48,7 +33,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "crawled_at": "2026-12-05T16:16:39.476641+00:00"
+   "crawled_at": "2026-12-06T16:17:06.993441+00:00"
   },
   {
    "job_id": "remotive:1185979",
@@ -63,7 +48,22 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "crawled_at": "2026-12-04T15:48:21.998503+00:00"
+   "crawled_at": "2026-12-06T16:17:06.993134+00:00"
+  },
+  {
+   "job_id": "remotive:2091166",
+   "title": "Content Reviewer - United States",
+   "company": "TELUS Digital",
+   "region": "USA",
+   "salary": "$14/hour",
+   "has_salary": true,
+   "repl_kw": "content",
+   "ai_skill_kw": "ai,ml",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "remotive",
+   "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091166",
+   "crawled_at": "2026-12-05T16:16:39.478787+00:00"
   },
   {
    "job_id": "remoteok:1138185",
@@ -198,7 +198,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-05T16:16:39.726907+00:00"
+   "crawled_at": "2026-12-06T16:17:07.178475+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -213,7 +213,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-05T16:16:39.726024+00:00"
+   "crawled_at": "2026-12-06T16:17:07.177840+00:00"
   },
   {
    "job_id": "greenhouse:8265686",
@@ -228,7 +228,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8265686",
-   "crawled_at": "2026-12-05T16:16:39.661854+00:00"
+   "crawled_at": "2026-12-06T16:17:07.129921+00:00"
   },
   {
    "job_id": "greenhouse:5601881",
@@ -243,7 +243,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "crawled_at": "2026-12-05T16:16:39.650076+00:00"
+   "crawled_at": "2026-12-06T16:17:07.120871+00:00"
   },
   {
    "job_id": "greenhouse:8354566",
@@ -258,7 +258,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8354566",
-   "crawled_at": "2026-12-05T16:16:39.648950+00:00"
+   "crawled_at": "2026-12-06T16:17:07.120000+00:00"
   },
   {
    "job_id": "greenhouse:8008481003",
@@ -273,7 +273,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-   "crawled_at": "2026-12-05T16:16:39.613992+00:00"
+   "crawled_at": "2026-12-06T16:17:07.093149+00:00"
   },
   {
    "job_id": "greenhouse:8304832",
@@ -288,7 +288,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://instacart.careers/job/?gh_jid=8304832",
-   "crawled_at": "2026-12-05T16:16:39.613416+00:00"
+   "crawled_at": "2026-12-06T16:17:07.092674+00:00"
   },
   {
    "job_id": "greenhouse:8334884",
@@ -303,7 +303,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
-   "crawled_at": "2026-12-05T16:16:39.564288+00:00"
+   "crawled_at": "2026-12-06T16:17:07.055202+00:00"
   },
   {
    "job_id": "greenhouse:8139781",
@@ -318,7 +318,37 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8139781",
-   "crawled_at": "2026-12-05T16:16:39.563401+00:00"
+   "crawled_at": "2026-12-06T16:17:07.054522+00:00"
+  },
+  {
+   "job_id": "arbeitnow:remote-content-writer-37635",
+   "title": "Content Writer",
+   "company": "Duna",
+   "region": "Remote (Europe)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content,writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
+   "crawled_at": "2026-12-06T16:17:07.008406+00:00"
+  },
+  {
+   "job_id": "remoteok:1138580",
+   "title": "Membership Content Producer",
+   "company": "Healthy Gamer",
+   "region": "US Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
+   "crawled_at": "2026-12-06T16:17:06.991734+00:00"
   },
   {
    "job_id": "arbeitnow:remote-legal-policy-localization-tester-website-uat-276613",
@@ -409,36 +439,6 @@
    "source": "arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/lilt-production/remote-technical-localization-tester-ai-ml-cybersecurity-website-uat-46085",
    "crawled_at": "2026-12-05T16:16:39.509513+00:00"
-  },
-  {
-   "job_id": "arbeitnow:remote-content-writer-37635",
-   "title": "Content Writer",
-   "company": "Duna",
-   "region": "Remote (Europe)",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content,writer",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": false,
-   "source": "arbeitnow",
-   "url": "https://www.arbeitnow.nl/jobs/companies/duna/remote-content-writer-37635",
-   "crawled_at": "2026-12-05T16:16:39.488981+00:00"
-  },
-  {
-   "job_id": "remoteok:1138580",
-   "title": "Membership Content Producer",
-   "company": "Healthy Gamer",
-   "region": "US Only",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": false,
-   "source": "remoteok",
-   "url": "https://remoteOK.com/remote-jobs/remote-membership-content-producer-healthy-gamer-1138580",
-   "crawled_at": "2026-12-05T16:16:39.473939+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer",
@@ -2169,6 +2169,21 @@
    "crawled_at": "2026-09-12T11:34:24.129192+00:00"
   },
   {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "title": "Remote Data Entry Clerk",
+   "company": "NoGigiddy",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data entry",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "crawled_at": "2026-12-06T16:17:07.177076+00:00"
+  },
+  {
    "job_id": "arbeitnow:freelance-localization-specialist-korean-schwangau-406137",
    "title": "Freelance Localization Specialist - Korean",
    "company": "Kayak",
@@ -3009,21 +3024,6 @@
    "crawled_at": "2026-09-03T12:03:07.553168+00:00"
   },
   {
-   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "title": "Content Strategy Leader",
-   "company": "Gusto, Inc.",
-   "region": "Anywhere in the World",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "weworkremotely",
-   "url": "https://weworkremotely.com/remote-jobs/gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "crawled_at": "2026-12-05T16:16:39.723761+00:00"
-  },
-  {
    "job_id": "greenhouse:8054644",
    "title": "Social Media & Content Manager",
    "company": "Flexport",
@@ -3036,7 +3036,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
-   "crawled_at": "2026-12-05T16:16:39.665616+00:00"
+   "crawled_at": "2026-12-06T16:17:07.132797+00:00"
   },
   {
    "job_id": "greenhouse:8054645",
@@ -3051,7 +3051,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
-   "crawled_at": "2026-12-05T16:16:39.665590+00:00"
+   "crawled_at": "2026-12-06T16:17:07.132776+00:00"
   },
   {
    "job_id": "greenhouse:8044163",
@@ -3066,7 +3066,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
-   "crawled_at": "2026-12-05T16:16:39.665561+00:00"
+   "crawled_at": "2026-12-06T16:17:07.132754+00:00"
   },
   {
    "job_id": "greenhouse:8203216",
@@ -3081,7 +3081,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8203216",
-   "crawled_at": "2026-12-05T16:16:39.650475+00:00"
+   "crawled_at": "2026-12-06T16:17:07.121172+00:00"
   },
   {
    "job_id": "greenhouse:8376773",
@@ -3096,7 +3096,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8376773",
-   "crawled_at": "2026-12-05T16:16:39.649394+00:00"
+   "crawled_at": "2026-12-06T16:17:07.120338+00:00"
   },
   {
    "job_id": "greenhouse:8435397",
@@ -3111,7 +3111,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/gusto/jobs/8435397",
-   "crawled_at": "2026-12-05T16:16:39.641262+00:00"
+   "crawled_at": "2026-12-06T16:17:07.114084+00:00"
   },
   {
    "job_id": "greenhouse:8879740002",
@@ -3126,7 +3126,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002",
-   "crawled_at": "2026-12-05T16:16:39.618496+00:00"
+   "crawled_at": "2026-12-06T16:17:07.096613+00:00"
   },
   {
    "job_id": "greenhouse:8247246",
@@ -3141,7 +3141,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
-   "crawled_at": "2026-12-05T16:16:39.566684+00:00"
+   "crawled_at": "2026-12-06T16:17:07.057041+00:00"
   },
   {
    "job_id": "greenhouse:7718015",
@@ -3156,7 +3156,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
-   "crawled_at": "2026-12-05T16:16:39.565363+00:00"
+   "crawled_at": "2026-12-06T16:17:07.056026+00:00"
   },
   {
    "job_id": "greenhouse:8414600",
@@ -3171,7 +3171,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
-   "crawled_at": "2026-12-05T16:16:39.564337+00:00"
+   "crawled_at": "2026-12-06T16:17:07.055239+00:00"
   },
   {
    "job_id": "greenhouse:8412438",
@@ -3186,7 +3186,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8412438",
-   "crawled_at": "2026-12-05T16:16:39.557612+00:00"
+   "crawled_at": "2026-12-06T16:17:07.050148+00:00"
   },
   {
    "job_id": "greenhouse:8438617",
@@ -3201,7 +3201,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
-   "crawled_at": "2026-12-05T16:16:39.557546+00:00"
+   "crawled_at": "2026-12-06T16:17:07.050097+00:00"
   },
   {
    "job_id": "greenhouse:8324482",
@@ -3216,7 +3216,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-   "crawled_at": "2026-12-05T16:16:39.530853+00:00"
+   "crawled_at": "2026-12-06T16:17:07.029885+00:00"
   },
   {
    "job_id": "greenhouse:8324476",
@@ -3231,7 +3231,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
-   "crawled_at": "2026-12-05T16:16:39.530824+00:00"
+   "crawled_at": "2026-12-06T16:17:07.029863+00:00"
   },
   {
    "job_id": "greenhouse:8922693002",
@@ -3246,7 +3246,37 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
-   "crawled_at": "2026-12-05T16:16:39.530136+00:00"
+   "crawled_at": "2026-12-06T16:17:07.029348+00:00"
+  },
+  {
+   "job_id": "jobicy:167729",
+   "title": "Content Developer",
+   "company": "CentralReach",
+   "region": "USA",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/167729-content-developer",
+   "crawled_at": "2026-12-06T16:17:07.024111+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "title": "Content Strategy Leader",
+   "company": "Gusto, Inc.",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/gusto-inc-content-strategy-leader?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "crawled_at": "2026-12-05T16:16:39.723761+00:00"
   },
   {
    "job_id": "himalayas:https://himalayas.app/companies/syneos-health-india-private-limited/jobs/senior-medical-writer-remote-fsp-team",
@@ -5496,7 +5526,7 @@
    "senior": true,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/marketing/content-creator-youtube-2091173",
-   "crawled_at": "2026-12-05T16:16:39.477764+00:00"
+   "crawled_at": "2026-12-06T16:17:06.994279+00:00"
   },
   {
    "job_id": "remoteok:1138129",
@@ -5556,7 +5586,7 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/stripe-briefing-content-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "crawled_at": "2026-12-05T16:16:39.729571+00:00"
+   "crawled_at": "2026-12-06T16:17:07.180479+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/silverback-strategies-seo-team-lead?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
