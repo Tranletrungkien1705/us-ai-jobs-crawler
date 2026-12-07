@@ -1,7 +1,7 @@
 {
  "count": 250,
  "fit": 250,
- "remote": 43,
+ "remote": 44,
  "jobs": [
   {
    "title": "[Hanoi] Associate QA cum Customer Support",
@@ -122,6 +122,26 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-25"
+  },
+  {
+   "title": "[Remote] Manufacturing Integration Engineer (MES/ ERP/ IIOT)",
+   "company": "NSC Software",
+   "location": "Hanoi Capital Region",
+   "url": "https://vn.linkedin.com/jobs/view/remote-manufacturing-integration-engineer-mes-erp-iiot-at-nsc-software-4498079856",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": true,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-07"
   },
   {
    "title": "[Remote] Mid/Senior Full Stack Developer",
@@ -1269,7 +1289,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 0,
+   "min_years": 4,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-04"
@@ -4963,26 +4983,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-02"
-  },
-  {
-   "title": "Chuyên viên Triển khai ứng dụng",
-   "company": "Nam Cuong Talent",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-tri%E1%BB%83n-khai-%E1%BB%A9ng-d%E1%BB%A5ng-at-nam-cuong-talent-4489455998",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-12-06"
   }
  ]
 }
