@@ -1195,6 +1195,26 @@
    "first_seen": "2026-10-26"
   },
   {
+   "title": ".NET Developer (3–5 YoE)",
+   "company": "HCLTech Vietnam",
+   "location": "Hanoi Capital Region",
+   "url": "https://vn.linkedin.com/jobs/view/net-developer-3%E2%80%935-yoe-at-hcltech-vietnam-4496896414",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": true,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-08"
+  },
+  {
    "title": ".NET Developer (English)",
    "company": "CMC Global Company Limited.",
    "location": "Hanoi Capital Region",
@@ -1289,7 +1309,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 4,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-04"
@@ -4963,26 +4983,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-23"
-  },
-  {
-   "title": "Chuyên viên cao cấp Vận hành ứng dụng (AppOps)",
-   "company": "One Mount",
-   "location": "Hanoi Capital Region",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-v%E1%BA%ADn-h%C3%A0nh-%E1%BB%A9ng-d%E1%BB%A5ng-appops-at-one-mount-4485455968",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-11-02"
   }
  ]
 }
