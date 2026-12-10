@@ -1,10 +1,25 @@
 {
- "updated": "2026-12-09T22:15:49.571012+00:00",
- "count": 449,
- "salaried": 29,
- "low_english": 319,
- "fit": 141,
+ "updated": "2026-12-10T23:56:39.654541+00:00",
+ "count": 463,
+ "salaried": 30,
+ "low_english": 328,
+ "fit": 146,
  "jobs": [
+  {
+   "job_id": "himalayas:https://himalayas.app/companies/centene-corporation/jobs/data-analyst-iii-power-bi-snowflake",
+   "title": "Data Analyst III Power BI, Snowflake",
+   "company": "Centene Corporation",
+   "region": "United States",
+   "salary": "126200",
+   "has_salary": true,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "himalayas",
+   "url": "https://himalayas.app/companies/centene-corporation/jobs/data-analyst-iii-power-bi-snowflake?utm_source=api",
+   "crawled_at": "2026-12-10T23:56:39.509354+00:00"
+  },
   {
    "job_id": "remotive:2091177",
    "title": "Content Reviewer - United States",
@@ -18,7 +33,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/all-others/content-reviewer-united-states-2091177",
-   "crawled_at": "2026-12-09T22:15:49.414869+00:00"
+   "crawled_at": "2026-12-10T23:56:39.478244+00:00"
   },
   {
    "job_id": "remotive:1749306",
@@ -33,7 +48,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "crawled_at": "2026-12-09T22:15:49.414379+00:00"
+   "crawled_at": "2026-12-10T23:56:39.477687+00:00"
   },
   {
    "job_id": "remotive:1185979",
@@ -48,7 +63,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "crawled_at": "2026-12-09T22:15:49.414150+00:00"
+   "crawled_at": "2026-12-10T23:56:39.477410+00:00"
   },
   {
    "job_id": "remotive:2091166",
@@ -186,21 +201,6 @@
    "crawled_at": "2026-08-26T09:40:36.515146+00:00"
   },
   {
-   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "title": "Graphic Designer",
-   "company": "Cata-Kor",
-   "region": "Anywhere in the World",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "graphic design",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": false,
-   "source": "weworkremotely",
-   "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-09T22:15:49.569128+00:00"
-  },
-  {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
    "title": "Content Designer II",
    "company": "Affirm",
@@ -213,7 +213,82 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-09T22:15:49.568625+00:00"
+   "crawled_at": "2026-12-10T23:56:39.652110+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "title": "Graphic Designer",
+   "company": "Cata-Kor",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "graphic design",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
+   "crawled_at": "2026-12-10T23:56:39.651052+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "title": "Video Editor (Full Time, Remote)",
+   "company": "Forward Push Law Firm Marketing",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "editor",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/forward-push-law-firm-marketing-video-editor-full-time-remote-1?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "crawled_at": "2026-12-10T23:56:39.648681+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "title": "Content writer",
+   "company": "Contra",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content,writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "crawled_at": "2026-12-10T23:56:39.648253+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "title": "Copy Writer",
+   "company": "Contra",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "crawled_at": "2026-12-10T23:56:39.647972+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "title": "AI Drama Video Editor - $2.5K–$3K/mo Base + % of Ad Spend + Uncapped Bonuses (Full-Time, Remote)",
+   "company": "Lunavia",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "editor",
+   "ai_skill_kw": "ai",
+   "needs_speaking": false,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/lunavia-ai-drama-video-editor-2-5k-3k-mo-base-of-ad-spend-uncapped?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
+   "crawled_at": "2026-12-10T23:56:39.647633+00:00"
   },
   {
    "job_id": "greenhouse:8265686",
@@ -228,7 +303,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8265686",
-   "crawled_at": "2026-12-09T22:15:49.530278+00:00"
+   "crawled_at": "2026-12-10T23:56:39.607078+00:00"
   },
   {
    "job_id": "greenhouse:5601881",
@@ -243,7 +318,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "crawled_at": "2026-12-09T22:15:49.522751+00:00"
+   "crawled_at": "2026-12-10T23:56:39.599137+00:00"
   },
   {
    "job_id": "greenhouse:8354566",
@@ -258,7 +333,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8354566",
-   "crawled_at": "2026-12-09T22:15:49.521958+00:00"
+   "crawled_at": "2026-12-10T23:56:39.598351+00:00"
   },
   {
    "job_id": "greenhouse:8008481003",
@@ -273,7 +348,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-   "crawled_at": "2026-12-09T22:15:49.499579+00:00"
+   "crawled_at": "2026-12-10T23:56:39.574282+00:00"
   },
   {
    "job_id": "greenhouse:8304832",
@@ -288,7 +363,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://instacart.careers/job/?gh_jid=8304832",
-   "crawled_at": "2026-12-09T22:15:49.499182+00:00"
+   "crawled_at": "2026-12-10T23:56:39.573867+00:00"
   },
   {
    "job_id": "greenhouse:8334884",
@@ -303,7 +378,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8334884",
-   "crawled_at": "2026-12-09T22:15:49.467801+00:00"
+   "crawled_at": "2026-12-10T23:56:39.539308+00:00"
   },
   {
    "job_id": "greenhouse:8139781",
@@ -318,7 +393,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/reddit/jobs/8139781",
-   "crawled_at": "2026-12-09T22:15:49.467235+00:00"
+   "crawled_at": "2026-12-10T23:56:39.538702+00:00"
   },
   {
    "job_id": "arbeitnow:data-analyst-482589",
@@ -2184,6 +2259,21 @@
    "crawled_at": "2026-09-12T11:34:24.129192+00:00"
   },
   {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "title": "Remote Data Entry Clerk",
+   "company": "NoGigiddy",
+   "region": "Anywhere in the World",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data entry",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": false,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
+   "crawled_at": "2026-12-10T23:56:39.649420+00:00"
+  },
+  {
    "job_id": "ashby:84447286-6ea6-4c13-a7f2-4857baf11b48",
    "title": "Content Operations - Audiobooks",
    "company": "ElevenLabs",
@@ -2196,7 +2286,22 @@
    "senior": false,
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/ElevenLabs/84447286-6ea6-4c13-a7f2-4857baf11b48",
-   "crawled_at": "2026-12-09T22:15:49.563151+00:00"
+   "crawled_at": "2026-12-10T23:56:39.644034+00:00"
+  },
+  {
+   "job_id": "arbeitnow:pricing-operations-research-data-analyst-375780",
+   "title": "Pricing Operations Research & Data Analyst",
+   "company": "Castrol",
+   "region": "(unspecified)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": false,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/castrol/pricing-operations-research-data-analyst-375780",
+   "crawled_at": "2026-12-10T23:56:39.482165+00:00"
   },
   {
    "job_id": "remoteok:1138769",
@@ -2211,7 +2316,7 @@
    "senior": false,
    "source": "remoteok",
    "url": "https://remoteOK.com/remote-jobs/remote-content-operations-audiobooks-elevenlabs-1138769",
-   "crawled_at": "2026-12-09T22:15:49.412308+00:00"
+   "crawled_at": "2026-12-10T23:56:39.476174+00:00"
   },
   {
    "job_id": "remoteok:1138774",
@@ -2226,22 +2331,7 @@
    "senior": false,
    "source": "remoteok",
    "url": "https://remoteOK.com/remote-jobs/remote-telugu-localization-translator-localization-duolingo-1138774",
-   "crawled_at": "2026-12-09T22:15:49.411942+00:00"
-  },
-  {
-   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "title": "Remote Data Entry Clerk",
-   "company": "NoGigiddy",
-   "region": "Anywhere in the World",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "data entry",
-   "ai_skill_kw": "",
-   "needs_speaking": true,
-   "senior": false,
-   "source": "weworkremotely",
-   "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "crawled_at": "2026-12-06T16:17:07.177076+00:00"
+   "crawled_at": "2026-12-10T23:56:39.475773+00:00"
   },
   {
    "job_id": "arbeitnow:freelance-localization-specialist-korean-schwangau-406137",
@@ -3084,6 +3174,21 @@
    "crawled_at": "2026-09-03T12:03:07.553168+00:00"
   },
   {
+   "job_id": "greenhouse:8054644",
+   "title": "Social Media & Content Manager",
+   "company": "Flexport",
+   "region": "New York City, New York, United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
+   "crawled_at": "2026-12-10T23:56:39.609892+00:00"
+  },
+  {
    "job_id": "greenhouse:8054645",
    "title": "Social Media & Content Manager",
    "company": "Flexport",
@@ -3096,7 +3201,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
-   "crawled_at": "2026-12-09T22:15:49.532778+00:00"
+   "crawled_at": "2026-12-10T23:56:39.609873+00:00"
   },
   {
    "job_id": "greenhouse:8044163",
@@ -3111,22 +3216,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
-   "crawled_at": "2026-12-09T22:15:49.532762+00:00"
-  },
-  {
-   "job_id": "greenhouse:8054644",
-   "title": "Social Media & Content Manager",
-   "company": "Flexport",
-   "region": "New York City, New York, United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
-   "crawled_at": "2026-12-09T22:15:49.532744+00:00"
+   "crawled_at": "2026-12-10T23:56:39.609843+00:00"
   },
   {
    "job_id": "greenhouse:8203216",
@@ -3141,7 +3231,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8203216",
-   "crawled_at": "2026-12-09T22:15:49.522991+00:00"
+   "crawled_at": "2026-12-10T23:56:39.599386+00:00"
   },
   {
    "job_id": "greenhouse:8376773",
@@ -3156,7 +3246,217 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8376773",
-   "crawled_at": "2026-12-09T22:15:49.522239+00:00"
+   "crawled_at": "2026-12-10T23:56:39.598652+00:00"
+  },
+  {
+   "job_id": "greenhouse:8879740002",
+   "title": "Director of Communications & Content, Chime Enterprise",
+   "company": "Chime",
+   "region": "New York, NY, USA",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002",
+   "crawled_at": "2026-12-10T23:56:39.577352+00:00"
+  },
+  {
+   "job_id": "greenhouse:8247246",
+   "title": "Staff Machine Learning Engineer, Content Understanding",
+   "company": "Pinterest",
+   "region": "San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "machine learning",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
+   "crawled_at": "2026-12-10T23:56:39.540883+00:00"
+  },
+  {
+   "job_id": "greenhouse:7718015",
+   "title": "Senior Product Manager, Deceptive Content",
+   "company": "Pinterest",
+   "region": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
+   "crawled_at": "2026-12-10T23:56:39.539960+00:00"
+  },
+  {
+   "job_id": "greenhouse:8414600",
+   "title": "Data Science Manager II, Content",
+   "company": "Pinterest",
+   "region": "San Francisco, CA, US; Remote, US",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
+   "crawled_at": "2026-12-10T23:56:39.539341+00:00"
+  },
+  {
+   "job_id": "greenhouse:6282461004",
+   "title": "Content Strategist",
+   "company": "Figma",
+   "region": "San Francisco, CA • New York, NY • United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004",
+   "crawled_at": "2026-12-10T23:56:39.534795+00:00"
+  },
+  {
+   "job_id": "greenhouse:8412438",
+   "title": "Sr. Content Creator, AP Business and Personal Finance (12-Month Fixed Term)",
+   "company": "Khan Academy",
+   "region": "San Mateo, CA / Remote (Continental US + Hawaii)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8412438",
+   "crawled_at": "2026-12-10T23:56:39.534334+00:00"
+  },
+  {
+   "job_id": "greenhouse:8438617",
+   "title": "Senior Quality Analyst, Khan Kids (12 month contract, 40 hours/week, $55/hour)",
+   "company": "Khan Academy",
+   "region": "San Mateo, CA / Remote (Continental US + Hawaii + Canada Only)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "quality analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
+   "crawled_at": "2026-12-10T23:56:39.534287+00:00"
+  },
+  {
+   "job_id": "greenhouse:8324476",
+   "title": "Contract Senior Data Analyst, Firefox",
+   "company": "Mozilla",
+   "region": "Remote UK",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
+   "crawled_at": "2026-12-10T23:56:39.516175+00:00"
+  },
+  {
+   "job_id": "greenhouse:8324482",
+   "title": "Contract Senior Data Analyst, Firefox",
+   "company": "Mozilla",
+   "region": "Remote Germany",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
+   "crawled_at": "2026-12-10T23:56:39.516154+00:00"
+  },
+  {
+   "job_id": "greenhouse:8922693002",
+   "title": "Staff Technical Writer",
+   "company": "GitLab",
+   "region": "Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "technical writer,writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
+   "crawled_at": "2026-12-10T23:56:39.515664+00:00"
+  },
+  {
+   "job_id": "arbeitnow:remote-senior-medical-writer-principal-medical-writer-219274",
+   "title": "Senior Medical Writer/Principal Medical Writer",
+   "company": "Precisionmedicinegroup",
+   "region": "Remote",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.co.uk/jobs/companies/precisionmedicinegroup/remote-senior-medical-writer-principal-medical-writer-219274",
+   "crawled_at": "2026-12-10T23:56:39.505845+00:00"
+  },
+  {
+   "job_id": "arbeitnow:senior-data-analyst-product-analytics-297968",
+   "title": "Senior Data Analyst - Product Analytics (m/f/d)",
+   "company": "autoscout24",
+   "region": "(unspecified)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-297968",
+   "crawled_at": "2026-12-10T23:56:39.491536+00:00"
+  },
+  {
+   "job_id": "arbeitnow:senior-data-analyst-product-analytics-412598",
+   "title": "Senior Data Analyst - Product Analytics (m/f/d)",
+   "company": "autoscout24",
+   "region": "(unspecified)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/autoscout24/senior-data-analyst-product-analytics-412598",
+   "crawled_at": "2026-12-10T23:56:39.491112+00:00"
+  },
+  {
+   "job_id": "remoteok:1138818",
+   "title": "SEO Content Manager (Contract)",
+   "company": "Healthy Gamer",
+   "region": "US Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content,seo",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "remoteok",
+   "url": "https://remoteOK.com/remote-jobs/remote-seo-content-manager-contract-healthy-gamer-1138818",
+   "crawled_at": "2026-12-10T23:56:39.475148+00:00"
   },
   {
    "job_id": "greenhouse:8417808",
@@ -3172,156 +3472,6 @@
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8417808",
    "crawled_at": "2026-12-09T22:15:49.505776+00:00"
-  },
-  {
-   "job_id": "greenhouse:8879740002",
-   "title": "Director of Communications & Content, Chime Enterprise",
-   "company": "Chime",
-   "region": "New York, NY, USA",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/chime/jobs/8879740002?gh_jid=8879740002",
-   "crawled_at": "2026-12-09T22:15:49.502414+00:00"
-  },
-  {
-   "job_id": "greenhouse:8247246",
-   "title": "Staff Machine Learning Engineer, Content Understanding",
-   "company": "Pinterest",
-   "region": "San Francisco, CA, US; New York, NY, US; Seattle, WA, US; Remote, US",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "machine learning",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8247246",
-   "crawled_at": "2026-12-09T22:15:49.469260+00:00"
-  },
-  {
-   "job_id": "greenhouse:7718015",
-   "title": "Senior Product Manager, Deceptive Content",
-   "company": "Pinterest",
-   "region": "San Francisco, CA, US; Seattle, WA, US; Remote, CA, US",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=7718015",
-   "crawled_at": "2026-12-09T22:15:49.468429+00:00"
-  },
-  {
-   "job_id": "greenhouse:8414600",
-   "title": "Data Science Manager II, Content",
-   "company": "Pinterest",
-   "region": "San Francisco, CA, US; Remote, US",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
-   "crawled_at": "2026-12-09T22:15:49.467833+00:00"
-  },
-  {
-   "job_id": "greenhouse:6282461004",
-   "title": "Content Strategist",
-   "company": "Figma",
-   "region": "San Francisco, CA • New York, NY • United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004",
-   "crawled_at": "2026-12-09T22:15:49.463671+00:00"
-  },
-  {
-   "job_id": "greenhouse:8412438",
-   "title": "Sr. Content Creator, AP Business and Personal Finance (12-Month Fixed Term)",
-   "company": "Khan Academy",
-   "region": "San Mateo, CA / Remote (Continental US + Hawaii)",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8412438",
-   "crawled_at": "2026-12-09T22:15:49.463221+00:00"
-  },
-  {
-   "job_id": "greenhouse:8438617",
-   "title": "Senior Quality Analyst, Khan Kids (12 month contract, 40 hours/week, $55/hour)",
-   "company": "Khan Academy",
-   "region": "San Mateo, CA / Remote (Continental US + Hawaii + Canada Only)",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "quality analyst",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
-   "crawled_at": "2026-12-09T22:15:49.463172+00:00"
-  },
-  {
-   "job_id": "greenhouse:8324476",
-   "title": "Contract Senior Data Analyst, Firefox",
-   "company": "Mozilla",
-   "region": "Remote UK",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "data analyst",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
-   "crawled_at": "2026-12-09T22:15:49.445954+00:00"
-  },
-  {
-   "job_id": "greenhouse:8324482",
-   "title": "Contract Senior Data Analyst, Firefox",
-   "company": "Mozilla",
-   "region": "Remote Germany",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "data analyst",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-   "crawled_at": "2026-12-09T22:15:49.445936+00:00"
-  },
-  {
-   "job_id": "greenhouse:8922693002",
-   "title": "Staff Technical Writer",
-   "company": "GitLab",
-   "region": "Remote, Canada; Remote, Poland; Remote, United Kingdom; Remote, United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "technical writer,writer",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
-   "crawled_at": "2026-12-09T22:15:49.445503+00:00"
   },
   {
    "job_id": "arbeitnow:senior-data-analyst-109717",
@@ -5706,7 +5856,7 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/stripe-briefing-content-strategist?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "crawled_at": "2026-12-09T22:15:49.571012+00:00"
+   "crawled_at": "2026-12-10T23:56:39.654541+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -5721,7 +5871,67 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/keeper-security-senior-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-09T22:15:49.567967+00:00"
+   "crawled_at": "2026-12-10T23:56:39.651374+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/k2-security-insurance-vp-senior-commercial-property-underwriter-e-s-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "title": "VP / Senior Commercial Property Underwriter - E&S (Remote)",
+   "company": "K2 Security Insurance",
+   "region": "USA Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/k2-security-insurance-vp-senior-commercial-property-underwriter-e-s-remote?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "crawled_at": "2026-12-10T23:56:39.649890+00:00"
+  },
+  {
+   "job_id": "ashby:22975e54-0b39-4fda-8a29-94269ef485b0",
+   "title": "Senior Content Producer",
+   "company": "Vanta",
+   "region": "Remote U.S.",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "ashby",
+   "url": "https://jobs.ashbyhq.com/vanta/22975e54-0b39-4fda-8a29-94269ef485b0",
+   "crawled_at": "2026-12-10T23:56:39.617198+00:00"
+  },
+  {
+   "job_id": "arbeitnow:senior-data-analyst-lifecycle-191320",
+   "title": "Senior Data Analyst, Lifecycle",
+   "company": "Finom",
+   "region": "(unspecified)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "data analyst",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.nl/jobs/companies/finom/senior-data-analyst-lifecycle-191320",
+   "crawled_at": "2026-12-10T23:56:39.486546+00:00"
+  },
+  {
+   "job_id": "arbeitnow:head-of-aeo-seo-423176",
+   "title": "Head of AEO & SEO (f/m/x)",
+   "company": "Auto1Group",
+   "region": "(unspecified)",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "seo",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.com/jobs/companies/auto1group/head-of-aeo-seo-423176",
+   "crawled_at": "2026-12-10T23:56:39.480335+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/keeper-security-senior-seo-geo-specialist?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
