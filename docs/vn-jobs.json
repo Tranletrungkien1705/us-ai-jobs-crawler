@@ -1,7 +1,7 @@
 {
  "count": 250,
  "fit": 250,
- "remote": 44,
+ "remote": 45,
  "jobs": [
   {
    "title": "[Hanoi] Associate QA cum Customer Support",
@@ -697,6 +697,26 @@
    "first_seen": "2026-11-16"
   },
   {
+   "title": "Senior Software Engineer (Backend, C#/.NET)",
+   "company": "Climavision",
+   "location": "US Only",
+   "url": "https://remoteOK.com/remote-jobs/remote-senior-software-engineer-backend-c-net-climavision-1138880",
+   "source": "remoteok",
+   "level": "unspecified",
+   "senior": false,
+   "remote": true,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": true,
+   "min_years": 7,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-12"
+  },
+  {
    "title": "Senior Solutions Engineer (Pre-Sales) - Hanoi, Vietnam (One Year Renewable Contract - Remote)",
    "company": "Akamai Technologies",
    "location": "Hanoi, Hanoi, Vietnam",
@@ -1209,7 +1229,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 5,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-08"
@@ -1309,7 +1329,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 4,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-04"
@@ -1409,7 +1429,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 0,
+   "min_years": 5,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-13"
@@ -4964,25 +4984,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-10-18"
-  },
-  {
-   "title": "Chuyên viên Cao cấp Phát triển Ứng dụng Nền tảng (Core Development)",
-   "company": "VPBank Securities - Chứng khoán VPBank (VPBankS)",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-cao-c%E1%BA%A5p-ph%C3%A1t-tri%E1%BB%83n-%E1%BB%A9ng-d%E1%BB%A5ng-n%E1%BB%81n-t%E1%BA%A3ng-core-development-at-vpbank-securities-ch%E1%BB%A9ng-kho%C3%A1n-vpbank-vpbanks-4457698391",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 6,
-   "needs_english": false,
-   "fit": true
   }
  ]
 }
