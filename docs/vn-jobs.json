@@ -1329,7 +1329,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 0,
+   "min_years": 4,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-04"
@@ -1373,6 +1373,26 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-16"
+  },
+  {
+   "title": ".Net Developer (Từ 4 năm KN)",
+   "company": "Tinhvan Software JSC.",
+   "location": "Hoan Kiem, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/net-developer-t%E1%BB%AB-4-n%C4%83m-kn-at-tinhvan-software-jsc-4500924948",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": true,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-16"
   },
   {
    "title": ".NET Developer (Vietnamese Only)",
@@ -4964,26 +4984,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-11-11"
-  },
-  {
-   "title": "Chuyên gia Văn phòng Quản lý dự án PMO",
-   "company": "SeABank - Tuyển dụng",
-   "location": "Hoàn Kiếm district, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-gia-v%C4%83n-ph%C3%B2ng-qu%E1%BA%A3n-l%C3%BD-d%E1%BB%B1-%C3%A1n-pmo-at-seabank-tuy%E1%BB%83n-d%E1%BB%A5ng-4479536010",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-10-18"
   }
  ]
 }
