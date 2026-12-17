@@ -4608,6 +4608,26 @@
   },
   {
    "title": "Business Analyst",
+   "company": "RNDC Vietnam",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/business-analyst-at-rndc-vietnam-4501898868",
+   "source": "linkedin",
+   "level": "unspecified",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-17"
+  },
+  {
+   "title": "Business Analyst",
    "company": "Panasonic R&D Center Vietnam",
    "location": "Hanoi, Hanoi, Vietnam",
    "url": "https://vn.linkedin.com/jobs/view/business-analyst-at-panasonic-r-d-center-vietnam-4494916219",
@@ -4964,26 +4984,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-10-22"
-  },
-  {
-   "title": "CHUYÊN GIA CHUYỂN ĐỔI SỐ / QUẢN LÝ DỰ ÁN CHUYỂN ĐỔI SỐ (HEALTHCARE)",
-   "company": "LEAD Consulting",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-gia-chuy%E1%BB%83n-%C4%91%E1%BB%95i-s%E1%BB%91-qu%E1%BA%A3n-l%C3%BD-d%E1%BB%B1-%C3%A1n-chuy%E1%BB%83n-%C4%91%E1%BB%95i-s%E1%BB%91-healthcare-at-lead-consulting-4487458648",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-11-11"
   }
  ]
 }
