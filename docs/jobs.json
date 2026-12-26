@@ -1,8 +1,8 @@
 {
- "updated": "2026-12-25T14:38:42.176269+00:00",
+ "updated": "2026-12-26T14:03:14.211899+00:00",
  "count": 500,
  "salaried": 35,
- "low_english": 357,
+ "low_english": 359,
  "fit": 152,
  "jobs": [
   {
@@ -18,7 +18,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-copywriter-1749306",
-   "crawled_at": "2026-12-25T14:38:42.033454+00:00"
+   "crawled_at": "2026-12-26T14:03:13.972717+00:00"
   },
   {
    "job_id": "remotive:1185979",
@@ -33,7 +33,7 @@
    "senior": false,
    "source": "remotive",
    "url": "https://remotive.com/remote-jobs/writing/freelance-writer-1185979",
-   "crawled_at": "2026-12-25T14:38:42.033232+00:00"
+   "crawled_at": "2026-12-26T14:03:13.972313+00:00"
   },
   {
    "job_id": "remotive:2091177",
@@ -213,7 +213,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/affirm-content-designer-ii?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-25T14:38:42.175889+00:00"
+   "crawled_at": "2026-12-26T14:03:14.211256+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
@@ -228,7 +228,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/cata-kor-graphic-designer?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-25T14:38:42.175181+00:00"
+   "crawled_at": "2026-12-26T14:03:14.209945+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
@@ -243,7 +243,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/contra-content-writer-2?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "crawled_at": "2026-12-25T14:38:42.172826+00:00"
+   "crawled_at": "2026-12-26T14:03:14.205049+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
@@ -258,7 +258,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/contra-copy-writer?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "crawled_at": "2026-12-25T14:38:42.172599+00:00"
+   "crawled_at": "2026-12-26T14:03:14.204590+00:00"
   },
   {
    "job_id": "greenhouse:8265686",
@@ -273,7 +273,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8265686",
-   "crawled_at": "2026-12-25T14:38:42.139427+00:00"
+   "crawled_at": "2026-12-26T14:03:14.148011+00:00"
   },
   {
    "job_id": "greenhouse:5601881",
@@ -288,7 +288,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=5601881",
-   "crawled_at": "2026-12-25T14:38:42.132630+00:00"
+   "crawled_at": "2026-12-26T14:03:14.136606+00:00"
   },
   {
    "job_id": "greenhouse:8008481003",
@@ -303,7 +303,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/affirm/jobs/8008481003",
-   "crawled_at": "2026-12-25T14:38:42.111808+00:00"
+   "crawled_at": "2026-12-26T14:03:14.101499+00:00"
   },
   {
    "job_id": "greenhouse:8304832",
@@ -318,7 +318,7 @@
    "senior": false,
    "source": "greenhouse",
    "url": "https://instacart.careers/job/?gh_jid=8304832",
-   "crawled_at": "2026-12-25T14:38:42.111483+00:00"
+   "crawled_at": "2026-12-26T14:03:14.100947+00:00"
   },
   {
    "job_id": "arbeitnow:werkstudent-social-media-content-creation-mensch-dusseldorf-187767",
@@ -333,7 +333,7 @@
    "senior": false,
    "source": "arbeitnow",
    "url": "https://www.arbeitnow.com/jobs/companies/wppmedia/werkstudent-social-media-content-creation-mensch-dusseldorf-187767",
-   "crawled_at": "2026-12-25T14:38:42.040995+00:00"
+   "crawled_at": "2026-12-26T14:03:13.993578+00:00"
   },
   {
    "job_id": "arbeitnow:consultant-e-seo-h-f-toulouse-402748",
@@ -348,7 +348,7 @@
    "senior": false,
    "source": "arbeitnow",
    "url": "https://www.arbeitnow.fr/jobs/companies/pixalione/consultant-e-seo-h-f-toulouse-402748",
-   "crawled_at": "2026-12-25T14:38:42.036917+00:00"
+   "crawled_at": "2026-12-26T14:03:13.987207+00:00"
   },
   {
    "job_id": "jobicy:165490",
@@ -2286,7 +2286,7 @@
    "senior": false,
    "source": "remoteok",
    "url": "https://remoteOK.com/remote-jobs/remote-video-editor-awe-inspired-1139436",
-   "crawled_at": "2026-12-25T14:38:42.032275+00:00"
+   "crawled_at": "2026-12-26T14:03:13.970897+00:00"
   },
   {
    "job_id": "himalayas:https://himalayas.app/companies/advertise-purple/jobs/content-partnership-intern",
@@ -2406,7 +2406,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/awe-inspired-full-time-video-editor-remote-overseas?utm_source=rss&utm_medium=feed&utm_campaign=remote-design-jobs",
-   "crawled_at": "2026-12-25T14:38:42.174997+00:00"
+   "crawled_at": "2026-12-26T14:03:14.209563+00:00"
   },
   {
    "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
@@ -2421,7 +2421,7 @@
    "senior": false,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/nogigiddy-remote-data-entry-clerk-7?utm_source=rss&utm_medium=feed&utm_campaign=all-other-remote-jobs",
-   "crawled_at": "2026-12-25T14:38:42.173132+00:00"
+   "crawled_at": "2026-12-26T14:03:14.205559+00:00"
   },
   {
    "job_id": "ashby:84447286-6ea6-4c13-a7f2-4857baf11b48",
@@ -3426,7 +3426,22 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/veeva-systems-technical-product-manager-ai-promomats-commercial-content?utm_source=rss&utm_medium=feed&utm_campaign=remote-product-jobs",
-   "crawled_at": "2026-12-25T14:38:42.174434+00:00"
+   "crawled_at": "2026-12-26T14:03:14.208612+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "title": "Sr Underwriter",
+   "company": "Priority Technology Holdings, LLC",
+   "region": "USA Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/priority-technology-holdings-llc-sr-underwriter?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "crawled_at": "2026-12-26T14:03:14.207348+00:00"
   },
   {
    "job_id": "greenhouse:8044163",
@@ -3441,22 +3456,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8044163",
-   "crawled_at": "2026-12-25T14:38:42.141898+00:00"
-  },
-  {
-   "job_id": "greenhouse:8054645",
-   "title": "Social Media & Content Manager",
-   "company": "Flexport",
-   "region": "Chicago, Illinois, United States",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "greenhouse",
-   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
-   "crawled_at": "2026-12-25T14:38:42.141883+00:00"
+   "crawled_at": "2026-12-26T14:03:14.152230+00:00"
   },
   {
    "job_id": "greenhouse:8054644",
@@ -3471,7 +3471,22 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/flexport/jobs/8054644",
-   "crawled_at": "2026-12-25T14:38:42.141867+00:00"
+   "crawled_at": "2026-12-26T14:03:14.152202+00:00"
+  },
+  {
+   "job_id": "greenhouse:8054645",
+   "title": "Social Media & Content Manager",
+   "company": "Flexport",
+   "region": "Chicago, Illinois, United States",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "greenhouse",
+   "url": "https://job-boards.greenhouse.io/flexport/jobs/8054645",
+   "crawled_at": "2026-12-26T14:03:14.152173+00:00"
   },
   {
    "job_id": "greenhouse:8203216",
@@ -3486,7 +3501,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8203216",
-   "crawled_at": "2026-12-25T14:38:42.132842+00:00"
+   "crawled_at": "2026-12-26T14:03:14.136951+00:00"
   },
   {
    "job_id": "greenhouse:8376773",
@@ -3501,7 +3516,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://stripe.com/jobs/search?gh_jid=8376773",
-   "crawled_at": "2026-12-25T14:38:42.132195+00:00"
+   "crawled_at": "2026-12-26T14:03:14.135835+00:00"
   },
   {
    "job_id": "greenhouse:8400917",
@@ -3516,7 +3531,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8400917",
-   "crawled_at": "2026-12-25T14:38:42.084466+00:00"
+   "crawled_at": "2026-12-26T14:03:14.055699+00:00"
   },
   {
    "job_id": "greenhouse:8414600",
@@ -3531,7 +3546,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8414600",
-   "crawled_at": "2026-12-25T14:38:42.082941+00:00"
+   "crawled_at": "2026-12-26T14:03:14.053223+00:00"
   },
   {
    "job_id": "greenhouse:6282461004",
@@ -3546,7 +3561,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://boards.greenhouse.io/figma/jobs/6282461004?gh_jid=6282461004",
-   "crawled_at": "2026-12-25T14:38:42.078941+00:00"
+   "crawled_at": "2026-12-26T14:03:14.046574+00:00"
   },
   {
    "job_id": "greenhouse:8412438",
@@ -3561,7 +3576,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8412438",
-   "crawled_at": "2026-12-25T14:38:42.078529+00:00"
+   "crawled_at": "2026-12-26T14:03:14.045920+00:00"
   },
   {
    "job_id": "greenhouse:8438617",
@@ -3576,7 +3591,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/khanacademy/jobs/8438617",
-   "crawled_at": "2026-12-25T14:38:42.078488+00:00"
+   "crawled_at": "2026-12-26T14:03:14.045853+00:00"
   },
   {
    "job_id": "greenhouse:8324482",
@@ -3591,7 +3606,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324482",
-   "crawled_at": "2026-12-25T14:38:42.063506+00:00"
+   "crawled_at": "2026-12-26T14:03:14.021084+00:00"
   },
   {
    "job_id": "greenhouse:8324476",
@@ -3606,7 +3621,7 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/mozilla/jobs/8324476",
-   "crawled_at": "2026-12-25T14:38:42.063489+00:00"
+   "crawled_at": "2026-12-26T14:03:14.021052+00:00"
   },
   {
    "job_id": "greenhouse:8922693002",
@@ -3621,7 +3636,37 @@
    "senior": true,
    "source": "greenhouse",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8922693002",
-   "crawled_at": "2026-12-25T14:38:42.063049+00:00"
+   "crawled_at": "2026-12-26T14:03:14.020295+00:00"
+  },
+  {
+   "job_id": "jobicy:171763",
+   "title": "Staff Technical Writer",
+   "company": "GitLab",
+   "region": "Canada,  Poland,  UK,  USA",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "technical writer,writer",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "jobicy",
+   "url": "https://jobicy.com/jobs/171763-staff-technical-writer-2",
+   "crawled_at": "2026-12-26T14:03:14.014190+00:00"
+  },
+  {
+   "job_id": "arbeitnow:senior-pr-content-manager-contractor-lausanne-26371",
+   "title": "Senior PR & Content Manager (Contractor)",
+   "company": "Neuralconcept",
+   "region": "Lausanne",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "content",
+   "ai_skill_kw": "",
+   "needs_speaking": false,
+   "senior": true,
+   "source": "arbeitnow",
+   "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/senior-pr-content-manager-contractor-lausanne-26371",
+   "crawled_at": "2026-12-26T14:03:14.010127+00:00"
   },
   {
    "job_id": "jobicy:171440",
@@ -3637,21 +3682,6 @@
    "source": "jobicy",
    "url": "https://jobicy.com/jobs/171440-design-lead-ai-underwriter-p-c",
    "crawled_at": "2026-12-25T14:38:42.059435+00:00"
-  },
-  {
-   "job_id": "arbeitnow:senior-pr-content-manager-contractor-lausanne-26371",
-   "title": "Senior PR & Content Manager (Contractor)",
-   "company": "Neuralconcept",
-   "region": "Lausanne",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": false,
-   "senior": true,
-   "source": "arbeitnow",
-   "url": "https://www.arbeitnow.ch/jobs/companies/neuralconcept/senior-pr-content-manager-contractor-lausanne-26371",
-   "crawled_at": "2026-12-25T14:38:42.056888+00:00"
   },
   {
    "job_id": "greenhouse:8268923",
@@ -6411,7 +6441,22 @@
    "senior": true,
    "source": "weworkremotely",
    "url": "https://weworkremotely.com/remote-jobs/veeva-systems-content-partner-manager?utm_source=rss&utm_medium=feed&utm_campaign=remote-customer-support-jobs",
-   "crawled_at": "2026-12-25T14:38:42.176269+00:00"
+   "crawled_at": "2026-12-26T14:03:14.211899+00:00"
+  },
+  {
+   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "title": "Mortgage Underwriter - Future Opportunities",
+   "company": "Acrisure Mortgage LLC",
+   "region": "USA Only",
+   "salary": null,
+   "has_salary": false,
+   "repl_kw": "writer",
+   "ai_skill_kw": "",
+   "needs_speaking": true,
+   "senior": true,
+   "source": "weworkremotely",
+   "url": "https://weworkremotely.com/remote-jobs/acrisure-mortgage-llc-mortgage-underwriter-future-opportunities?utm_source=rss&utm_medium=feed&utm_campaign=remote-management-and-finance-jobs",
+   "crawled_at": "2026-12-26T14:03:14.207638+00:00"
   },
   {
    "job_id": "ashby:22975e54-0b39-4fda-8a29-94269ef485b0",
@@ -6426,7 +6471,7 @@
    "senior": true,
    "source": "ashby",
    "url": "https://jobs.ashbyhq.com/vanta/22975e54-0b39-4fda-8a29-94269ef485b0",
-   "crawled_at": "2026-12-25T14:38:42.147849+00:00"
+   "crawled_at": "2026-12-26T14:03:14.162171+00:00"
   },
   {
    "job_id": "jobicy:171475",
@@ -7447,51 +7492,6 @@
    "source": "arbeitnow",
    "url": "https://www.arbeitnow.co.uk/jobs/companies/moniepoint/remote-senior-content-designer-339118",
    "crawled_at": "2026-09-14T13:51:41.276146+00:00"
-  },
-  {
-   "job_id": "arbeitnow:senior-data-analyst-12-month-contract-sydney-australia-37623",
-   "title": "Senior Data Analyst (12-month contract)",
-   "company": "Hipagesgroup",
-   "region": "Sydney, Australia",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "data analyst",
-   "ai_skill_kw": "",
-   "needs_speaking": true,
-   "senior": true,
-   "source": "arbeitnow",
-   "url": "https://www.arbeitnow.co.uk/jobs/companies/hipagesgroup/senior-data-analyst-12-month-contract-sydney-australia-37623",
-   "crawled_at": "2026-09-14T13:51:41.275247+00:00"
-  },
-  {
-   "job_id": "ashby:fef0c5d0-6744-40e6-aeae-0c5644f6af5e",
-   "title": "APAC Campaigns & Content Lead",
-   "company": "Notion",
-   "region": "Sydney, Australia",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": true,
-   "senior": true,
-   "source": "ashby",
-   "url": "https://jobs.ashbyhq.com/Notion/fef0c5d0-6744-40e6-aeae-0c5644f6af5e",
-   "crawled_at": "2026-09-13T12:40:24.330646+00:00"
-  },
-  {
-   "job_id": "weworkremotely:https://weworkremotely.com/remote-jobs/xoangels-growth-manager-short-form-content-instagram-tiktok",
-   "title": "Growth Manager – Short-Form Content (Instagram & TikTok)",
-   "company": "xoangels",
-   "region": "Anywhere in the World",
-   "salary": null,
-   "has_salary": false,
-   "repl_kw": "content",
-   "ai_skill_kw": "",
-   "needs_speaking": true,
-   "senior": true,
-   "source": "weworkremotely",
-   "url": "https://weworkremotely.com/remote-jobs/xoangels-growth-manager-short-form-content-instagram-tiktok",
-   "crawled_at": "2026-09-11T12:09:24.291308+00:00"
   }
  ]
 }
