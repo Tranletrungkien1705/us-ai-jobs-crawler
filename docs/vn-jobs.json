@@ -1609,8 +1609,8 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 4,
-   "needs_english": true,
+   "min_years": 0,
+   "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-23"
   },
@@ -1769,7 +1769,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": false,
-   "min_years": 2,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-04"
@@ -1969,7 +1969,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": false,
-   "min_years": 4,
+   "min_years": 0,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-20"
@@ -2273,6 +2273,26 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-24"
+  },
+  {
+   "title": "[HN] Middle/Senior Backend Engineer - Amber Note (Flexible Onboarding)",
+   "company": "Base.vn",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/hn-middle-senior-backend-engineer-amber-note-flexible-onboarding-at-base-vn-4505259990",
+   "source": "linkedin",
+   "level": "middle",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": true,
+   "relevant": false,
+   "min_years": 0,
+   "needs_english": false,
+   "fit": true,
+   "first_seen": "2026-12-27"
   },
   {
    "title": "[HN] Middle/Senior Backend Engineer - Amber Note (Flexible Onboarding)",
@@ -4966,26 +4986,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-23"
-  },
-  {
-   "title": "Chuyên Viên Chương Trình Các Bộ Môn (Toán, ESL, Công Dân Toàn Cầu, Clise) (Open to Vietnamese Only)",
-   "company": "Vinschool",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-ch%C6%B0%C6%A1ng-tr%C3%ACnh-c%C3%A1c-b%E1%BB%99-m%C3%B4n-to%C3%A1n-esl-c%C3%B4ng-d%C3%A2n-to%C3%A0n-c%E1%BA%A7u-clise-open-to-vietnamese-only-at-vinschool-4499225587",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": true,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": true,
-   "fit": true,
-   "first_seen": "2026-12-25"
   }
  ]
 }
