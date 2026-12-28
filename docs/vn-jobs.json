@@ -1969,7 +1969,7 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": false,
-   "min_years": 0,
+   "min_years": 4,
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-20"
@@ -2029,8 +2029,8 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": false,
-   "min_years": 4,
-   "needs_english": true,
+   "min_years": 0,
+   "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-20"
   },
@@ -3532,6 +3532,26 @@
    "first_seen": "2026-09-25"
   },
   {
+   "title": "AI Transformation & Operations Coordinator (Hanoi-Full time Internship & Full-time)",
+   "company": "Rakuna",
+   "location": "Hanoi, Hanoi, Vietnam",
+   "url": "https://vn.linkedin.com/jobs/view/ai-transformation-operations-coordinator-hanoi-full-time-internship-full-time-at-rakuna-4498115195",
+   "source": "linkedin",
+   "level": "fresher",
+   "senior": false,
+   "remote": false,
+   "part_time": false,
+   "vietnamese_only": false,
+   "night": false,
+   "hanoi": true,
+   "junior_up": false,
+   "relevant": false,
+   "min_years": 2,
+   "needs_english": true,
+   "fit": true,
+   "first_seen": "2026-12-28"
+  },
+  {
    "title": "Application Consultant, Retail Planning",
    "company": "Centric Software",
    "location": "Hanoi, Hanoi, Vietnam",
@@ -4966,26 +4986,6 @@
    "needs_english": false,
    "fit": true,
    "first_seen": "2026-12-25"
-  },
-  {
-   "title": "Chuyên viên Chính phát triển phần mềm",
-   "company": "",
-   "location": "Hanoi, Hanoi, Vietnam",
-   "url": "https://vn.linkedin.com/jobs/view/chuy%C3%AAn-vi%C3%AAn-ch%C3%ADnh-ph%C3%A1t-tri%E1%BB%83n-ph%E1%BA%A7n-m%E1%BB%81m-4502084538",
-   "source": "linkedin",
-   "level": "unspecified",
-   "senior": false,
-   "remote": false,
-   "part_time": false,
-   "vietnamese_only": false,
-   "night": false,
-   "hanoi": true,
-   "junior_up": true,
-   "relevant": false,
-   "min_years": 0,
-   "needs_english": false,
-   "fit": true,
-   "first_seen": "2026-12-23"
   }
  ]
 }
