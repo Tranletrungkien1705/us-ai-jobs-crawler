@@ -1529,8 +1529,8 @@
    "hanoi": true,
    "junior_up": true,
    "relevant": true,
-   "min_years": 0,
-   "needs_english": false,
+   "min_years": 4,
+   "needs_english": true,
    "fit": true,
    "first_seen": "2026-12-31"
   },
